@@ -1,0 +1,92 @@
+@import "tailwindcss";
+@import "swiper/css";
+@import "swiper/css/navigation";
+
+/* Light theme */
+body.light {
+  --background: transparent;   /* page background */
+  --foreground: #111111;   /* default text */
+
+  --card-bg: #EDF2FB;
+  --card-text: #111111;
+
+  --sidebar-bg: #0B1C3E;   /* used for sidebar + header */
+  --sidebar-text: #EDF2FB;
+
+    --shadow-color: rgba(0, 0, 0, 0.15);
+    background-image: linear-gradient(135deg, #EDF2FB, #E2EAFC, #D7E3FC);
+  background-attachment: fixed; /* smooth scrolling */
+  background-size: cover;
+  --button-bg: #11244A;
+  --button-text: #ffffff;
+
+}
+
+/* Dark theme */
+/* Dark theme */
+body.dark {
+  --background: transparent; /* let gradient show instead */
+  --foreground: #ededed;
+
+  --card-bg: #11244a;      /* Cards slightly lighter than background */
+  --card-text: #f9fafb;
+
+  --sidebar-bg: #0B1C3E;   /* Sidebar + Header navy blue */
+  --sidebar-text: #f9fafb;
+
+  --card-shadow: rgba(255, 255, 255, 0.08); /* soft white glow, lighter than background */
+background-image: linear-gradient(135deg, #030A1C, #11244A, #0B1C3E);
+  background-attachment: fixed; /* smooth scrolling */
+  background-size: cover;
+  --button-bg: #E2EAFC;
+  --button-text: #111111;
+}
+
+.btn {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  transition: background-color 0.3s, color 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Global body styles */
+/* Global body styles */
+body {
+  background-color: var(--background);   /* was background */
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 0.3s, color 0.3s; /* was background */
+}
+
+/* Card styling */
+.card {
+  background-color: var(--card-bg);      /* was background */
+  color: var(--card-text);
+  transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
+}
+
+/* Sidebar & Header share the same style */
+.sidebar,
+.header {
+  background-color: var(--sidebar-bg);   /* was background */
+  color: var(--sidebar-text);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* (Optional) shadow color vars for glow */
+body.light { --shadow-color: rgba(0,0,0,0.15); }
+body.dark  { --shadow-color: rgba(17,36,74,0.6); }
+
+
+/* Optional smooth link hover */
+a {
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #3b82f6; /* Tailwind blue-500 */
+}
